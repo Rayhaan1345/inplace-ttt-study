@@ -1,6 +1,6 @@
 # In-Place TTT: a controlled small-budget study on Qwen3-4B
 
-Code for a controlled study of [In-Place Test-Time Training](https://arxiv.org/abs/2604.06169)
+*Code* for a controlled study of [In-Place Test-Time Training](https://arxiv.org/abs/2604.06169)
 (ByteDance Seed, ICLR 2026) on Qwen3-4B-Base. The paper reports RULER gains from continued
 pretraining with In-Place TTT against a matched control, but releases no checkpoints or data.
 This repository reproduces the matched comparison at a reduced budget (3B tokens, 32k context,
